@@ -19,4 +19,4 @@ const previewShims = {
   },
 };
 
-export default { ...base, plugins: [previewShims, ...((base as any).plugins ?? [])] };
+export default { ...base, root: process.cwd(), plugins: [previewShims, ...((base as any).plugins ?? [])] };
